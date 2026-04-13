@@ -36,7 +36,6 @@ class _HistoryForemanServiceWidgetState
 
     final result = await ApiService.post(ApiConstants.getForemanHistory, {
       'service_provider_id': SessionService.getString(PrefConstants.id),
-      'status': 'Accepted',
     });
 
     if (!mounted) return;

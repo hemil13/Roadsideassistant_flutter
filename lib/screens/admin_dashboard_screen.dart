@@ -4,6 +4,7 @@ import '../services/session_service.dart';
 import '../widgets/new_request_widget.dart';
 import '../widgets/history_request_widget.dart';
 import '../widgets/users_widget.dart';
+import '../widgets/foremen_widget.dart';
 
 class AdminDashboardScreen extends StatefulWidget {
   const AdminDashboardScreen({super.key});
@@ -19,7 +20,7 @@ class _AdminDashboardScreenState extends State<AdminDashboardScreen>
   @override
   void initState() {
     super.initState();
-    _tabController = TabController(length: 3, vsync: this);
+    _tabController = TabController(length: 4, vsync: this);
   }
 
   @override
@@ -71,6 +72,7 @@ class _AdminDashboardScreenState extends State<AdminDashboardScreen>
               Tab(text: 'New'),
               Tab(text: 'History'),
               Tab(text: 'Users'),
+              Tab(text: 'Foremen'),
             ],
           ),
         ),
@@ -80,6 +82,7 @@ class _AdminDashboardScreenState extends State<AdminDashboardScreen>
             NewRequestWidget(),
             HistoryRequestWidget(),
             UsersWidget(),
+            ForemenWidget(),
           ],
         ),
       ),

@@ -29,6 +29,7 @@ class ApiConstants {
   // Foreman
   static const String getForeman = '${baseUrl}getForeman.php';
   static const String getForemanList = '${baseUrl}getForemanList.php';
+  static const String deleteForeman = '${baseUrl}deleteForeman.php';
   static const String getForemanLocation = '${baseUrl}getForemanLocation.php';
   static const String updateForemanStatus = '${baseUrl}updateForemanStatus.php';
   static const String updateForemanServiceStatus = '${baseUrl}updateForemanServiceStatus.php';
